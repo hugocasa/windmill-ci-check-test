@@ -1,0 +1,8 @@
+summary: add test
+description: ''
+lock: '!inline f/ci/add_test.script.lock'
+kind: script
+schema:
+  type: object
+  properties: {}
+  required: []

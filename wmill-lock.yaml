@@ -1,0 +1,4 @@
+version: v2
+locks:
+  f/ci/add: ce5b6295ba244a27722e3ffb76ac48ea99b9edd3df47b408727dd0a82c814cd0
+  f/ci/add_test: 6f1acccbf76848a9623c560d2e533af25313078cb9d3a88281a35bc630957181

@@ -1,0 +1,8 @@
+summary: add
+description: ''
+lock: '!inline f/ci/add.script.lock'
+kind: script
+schema:
+  type: object
+  properties: {}
+  required: []
